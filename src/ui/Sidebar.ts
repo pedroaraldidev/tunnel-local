@@ -65,7 +65,7 @@ export class Sidebar {
       </div>
       
       <div style="text-align: center; margin-top: 1rem; font-size: 0.75rem; color: var(--text-muted);">
-        ${i18n.t('sidebar.developedBy')} <span id="dev-link" style="color: var(--accent-color); font-weight: 500; cursor: pointer; text-decoration: underline;">pedroaraldidev</span>
+        ${i18n.t('sidebar.developedBy')} <span id="dev-link" style="color: var(--accent-color); font-weight: 500; cursor: pointer; text-decoration: underline;">pedroaraldidev</span> <span style="opacity: 0.75; margin-left: 0.25rem; font-weight: 500;">v${typeof __APP_VERSION__ !== 'undefined' ? __APP_VERSION__ : '1.0.5'}</span>
       </div>
     `;
 
