@@ -2,6 +2,8 @@
   "name": "tunnel-local",
   "private": true,
   "version": "1.0.5",
+  "description": "Open-source desktop application for exposing local web servers securely via Cloudflare Tunnels.",
+  "author": "Pedro Araldi",
   "type": "module",
   "main": "dist-electron/main.js",
   "scripts": {
@@ -13,7 +15,7 @@
     "preview": "vite preview",
     "electron:start": "npm run build:electron && electron .",
     "start": "concurrently -k \"npm run dev\" \"npm run electron:start\"",
-    "build:exe": "npm run build && electron-builder",
+    "build:exe": "npm run build && electron-builder --publish never",
     "test": "vitest run"
   },
   "build": {
