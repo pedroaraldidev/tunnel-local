@@ -19,6 +19,16 @@
 
 ---
 
+> [!WARNING]
+> **⚠️ Caution with Custom Domains & Existing DNS Records**
+> When configuring custom domains or subdomains through Cloudflare authentication, **be careful not to use subdomains or hostnames that are already in use by active websites or production services**. 
+> 
+> Directing a Cloudflare Tunnel to an existing hostname will overwrite or route DNS records for that domain in your Cloudflare account. 
+> 
+> *Tip: You can protect critical domains by listing them in your `.env` file (`PROTECTED_DOMAINS=sub1.domain.com,sub2.domain.com`).*
+
+---
+
 ## 🛠️ Tech Stack
 
 - **Desktop Framework**: [Electron](https://electronjs.org/)
